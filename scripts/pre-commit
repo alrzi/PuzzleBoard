@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+export PATH="$PATH:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin"
+
+# Keep the project baseline and cache for normal commits.
+untracked_files() {
+    git --work-tree="$1" ls-files --others --exclude-standard -- . \
+        ':!*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved'
+}
+
+verify_index() {
+    git --work-tree="$1" diff --exit-code --stat --
+    generated=$(untracked_files "$1")
+    if [ -n "$generated" ]; then
+        printf 'CI generated files missing from the index:\n%s\n' "$generated" >&2
+        exit 1
+    fi
+}
+
+others=$(untracked_files "$PWD")
+if git diff --quiet -- && [ -z "$others" ]; then
+    swift-rules ci .
+    verify_index "$PWD"
+else
+    # Partial commit: validate the index without touching uncommitted work.
+    snapshot=$(mktemp -d "${TMPDIR:-/tmp}/puzzleboard-ci.XXXXXXXX")
+    trap 'rm -rf "$snapshot"' EXIT
+    git checkout-index --all --prefix="$snapshot/"
+    (
+        unset $(git rev-parse --local-env-vars)
+        cd "$snapshot"
+        swift-rules ci .
+    )
+    verify_index "$snapshot"
+fi

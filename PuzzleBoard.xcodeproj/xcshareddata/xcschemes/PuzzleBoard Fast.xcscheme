@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "2700"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES"
+      runPostActionsOnFailure = "NO">
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "95FD6831E6214302B910B93E"
+               BuildableName = "PuzzleBoard.app"
+               BlueprintName = "PuzzleBoard"
+               ReferencedContainer = "container:PuzzleBoard.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "95FD6831E6214302B910B93E"
+            BuildableName = "PuzzleBoard.app"
+            BlueprintName = "PuzzleBoard"
+            ReferencedContainer = "container:PuzzleBoard.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "80952A4C81079E5D310EF353"
+               BuildableName = "PuzzleBoardTests.xctest"
+               BlueprintName = "PuzzleBoardTests"
+               ReferencedContainer = "container:PuzzleBoard.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "DomainTests"
+               BuildableName = "DomainTests"
+               BlueprintName = "DomainTests"
+               ReferencedContainer = "container:Packages/Core/Domain">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "PuzzleDataTests"
+               BuildableName = "PuzzleDataTests"
+               BlueprintName = "PuzzleDataTests"
+               ReferencedContainer = "container:Packages/Core/Data">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "PuzzlePracticeTests"
+               BuildableName = "PuzzlePracticeTests"
+               BlueprintName = "PuzzlePracticeTests"
+               ReferencedContainer = "container:Packages/Presentation/PuzzlePractice">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "LoggingTests"
+               BuildableName = "LoggingTests"
+               BlueprintName = "LoggingTests"
+               ReferencedContainer = "container:Packages/Logging">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "VoiceDictationTests"
+               BuildableName = "VoiceDictationTests"
+               BlueprintName = "VoiceDictationTests"
+               ReferencedContainer = "container:Vendor/VoiceDictation">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "AppearanceTests"
+               BuildableName = "AppearanceTests"
+               BlueprintName = "AppearanceTests"
+               ReferencedContainer = "container:Packages/Presentation/Appearance">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "TrainingHomeTests"
+               BuildableName = "TrainingHomeTests"
+               BlueprintName = "TrainingHomeTests"
+               ReferencedContainer = "container:Packages/Presentation/TrainingHome">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "AgentUITests"
+               BuildableName = "AgentUITests"
+               BlueprintName = "AgentUITests"
+               ReferencedContainer = "container:Packages/CommonUI/AgentUI">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "TrainingSetupTests"
+               BuildableName = "TrainingSetupTests"
+               BlueprintName = "TrainingSetupTests"
+               ReferencedContainer = "container:Packages/Presentation/TrainingSetup">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference skipped = "NO" parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "StatisticsAssistantTests"
+               BuildableName = "StatisticsAssistantTests"
+               BlueprintName = "StatisticsAssistantTests"
+               ReferencedContainer = "container:Packages/Presentation/StatisticsAssistant">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = ""
+      selectedLauncherIdentifier = "Xcode.IDEFoundation.Launcher.PosixSpawn"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "95FD6831E6214302B910B93E"
+            BuildableName = "PuzzleBoard.app"
+            BlueprintName = "PuzzleBoard"
+            ReferencedContainer = "container:PuzzleBoard.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "95FD6831E6214302B910B93E"
+            BuildableName = "PuzzleBoard.app"
+            BlueprintName = "PuzzleBoard"
+            ReferencedContainer = "container:PuzzleBoard.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>

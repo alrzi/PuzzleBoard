@@ -1,0 +1,54 @@
+#!/usr/bin/env swift
+import Foundation
+
+func fail(_ message: String) -> Never {
+    FileHandle.standardError.write(Data((message + "\n").utf8))
+    exit(1)
+}
+
+func generate() throws {
+    let root = URL(fileURLWithPath: CommandLine.arguments[0]).resolvingSymlinksInPath()
+        .deletingLastPathComponent().deletingLastPathComponent()
+    var args = CommandLine.arguments.dropFirst()
+    var positional: [String] = []
+    var module: String?
+    var parameterized = false
+    while let arg = args.popFirst() {
+        switch arg {
+        case "--arguments": parameterized = true
+        case "--module":
+            guard let value = args.popFirst() else { fail("Missing module name") }
+            module = value
+        default: positional.append(arg)
+        }
+    }
+    guard positional.count == 2 else { fail("new-test <path/NameTests.swift> <English scenario> [--arguments] [--module NAME]") }
+    let file = URL(fileURLWithPath: positional[0], relativeTo: root).standardizedFileURL.resolvingSymlinksInPath()
+    guard file.path.hasPrefix(root.path + "/"), file.lastPathComponent.wholeMatch(of: #/[A-Z][A-Za-z0-9]*Tests\.swift/#) != nil else {
+        fail("Use a project path ending in <Name>Tests.swift")
+    }
+    let fm = FileManager.default
+    var target = file.deletingLastPathComponent()
+    while target.path != root.path && target.deletingLastPathComponent().lastPathComponent != "Tests"
+        && target.path != root.path + "/PuzzleBoardTests" {
+        target.deleteLastPathComponent()
+    }
+    var directory: ObjCBool = false
+    guard target.lastPathComponent.hasSuffix("Tests"), fm.fileExists(atPath: target.path, isDirectory: &directory),
+          directory.boolValue else { fail("Choose an existing test target") }
+    let name = module ?? String(target.lastPathComponent.dropLast(5))
+    guard name.wholeMatch(of: #/[A-Za-z_][A-Za-z0-9_]*/#) != nil else { fail("Invalid Swift module name") }
+    guard positional[1].wholeMatch(of: #/[A-Za-z0-9][A-Za-z0-9 ',.-]*/#) != nil else { fail("Use an English phrase without backticks") }
+    let suite = file.deletingPathExtension().lastPathComponent
+    let title = String(suite.dropLast(5)).replacingOccurrences(of: "([a-z0-9])([A-Z])", with: "$1 $2", options: .regularExpression)
+    var text = try String(contentsOf: root.appendingPathComponent("Templates/Testing/Suite.swift.template"), encoding: .utf8)
+    let tokens = ["MODULE": name, "SUITE": suite, "TITLE": title, "SCENARIO": positional[1],
+                  "ARGUMENTS": parameterized ? "(arguments: <#Collections#>)" : "",
+                  "PARAMETERS": parameterized ? "<#name: Type#>" : ""]
+    for (key, value) in tokens { text = text.replacingOccurrences(of: "__\(key)__", with: value) }
+    try fm.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+    try Data(text.utf8).write(to: file, options: .withoutOverwriting)
+    print(file.path.dropFirst(root.path.count + 1))
+}
+
+do { try generate() } catch { fail(error.localizedDescription) }

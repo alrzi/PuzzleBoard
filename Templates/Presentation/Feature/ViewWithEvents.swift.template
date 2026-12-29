@@ -1,0 +1,19 @@
+// Created by alrzi.
+// Copyright © 2026 alrzi. All rights reserved.
+
+import SwiftUI
+
+struct __FEATURE__View: View {
+    enum Event {
+        case appeared
+    }
+
+    let viewModel: __FEATURE__ViewModel
+    let onEventReceived: (Event) -> Void
+
+    var body: some View {
+        Color.clear.onAppear {
+            onEventReceived(.appeared)
+        }
+    }
+}

@@ -1,0 +1,93 @@
+#!/usr/bin/env swift
+import Foundation
+import Darwin
+
+let fm = FileManager.default
+let root = URL(fileURLWithPath: CommandLine.arguments[0]).resolvingSymlinksInPath()
+    .deletingLastPathComponent().deletingLastPathComponent()
+
+struct Problem: Error, CustomStringConvertible {
+    let description: String
+    init(_ text: String) { description = text }
+}
+
+func create(_ folder: URL, _ files: [String: String]) throws {
+    guard !fm.fileExists(atPath: folder.path), folder.resolvingSymlinksInPath().path == folder.path else {
+        throw Problem("Already exists or unsafe path: \(folder.path)")
+    }
+    let temporary = folder.deletingLastPathComponent().appendingPathComponent(UUID().uuidString)
+    try fm.createDirectory(at: temporary, withIntermediateDirectories: true)
+    defer { try? fm.removeItem(at: temporary) }
+    for (name, text) in files {
+        let url = temporary.appendingPathComponent(name)
+        try fm.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+        try text.write(to: url, atomically: true, encoding: .utf8)
+    }
+    try fm.moveItem(at: temporary, to: folder)
+}
+
+func generate() throws -> URL {
+    let args = Array(CommandLine.arguments.dropFirst())
+    let usage = "new-presentation feature <Feature> [--with-events] | subview <Feature> <Child>"
+    func valid(_ name: String) -> Bool {
+        name != "Self" && name.wholeMatch(of: #/[A-Z][A-Za-z0-9]*/#) != nil
+    }
+    guard args.count >= 2, valid(args[1]) else { throw Problem(usage) }
+    let feature = args[1]
+    let package = root.appendingPathComponent("Packages/Presentation/\(feature)")
+    let prefix = "Sources/\(feature)"
+    let sources = package.appendingPathComponent(prefix)
+    func render(_ template: String, child: String = "") throws -> String {
+        try String(contentsOf: root.appendingPathComponent("Templates/Presentation/\(template).swift.template"), encoding: .utf8)
+            .replacingOccurrences(of: "__FEATURE__", with: feature).replacingOccurrences(of: "__CHILD__", with: child)
+    }
+    if args[0] == "feature", args.count == 2 || (args.count == 3 && args[2] == "--with-events") {
+        let suffix = args.count == 3 ? "WithEvents" : ""
+        try create(package, [
+            "Package.swift": render("Feature/Package"),
+            ".swiftlint.yml": "parent_config: ../../../.swiftlint.yml\n",
+            "\(prefix)/\(feature)Factory.swift": render("Feature/Factory" + suffix),
+            "\(prefix)/\(feature)View.swift": render("Feature/View" + suffix),
+            "\(prefix)/\(feature)ViewModel.swift": render("Feature/ViewModel"),
+        ])
+        return package
+    }
+    guard args[0] == "subview", args.count == 3, valid(args[2]) else { throw Problem(usage) }
+    let child = args[2]
+    guard sources.resolvingSymlinksInPath().path == sources.path,
+          fm.fileExists(atPath: package.appendingPathComponent("Package.swift").path),
+          fm.fileExists(atPath: sources.appendingPathComponent("\(feature)Factory.swift").path) else {
+        throw Problem("\(feature) is not a presentation feature")
+    }
+    let fd = open(sources.path, O_RDONLY)
+    guard fd >= 0 else { throw Problem("Cannot open \(sources.path)") }
+    defer { close(fd) }
+    guard flock(fd, LOCK_EX) == 0 else { throw Problem("Cannot lock feature") }
+    let subviews = sources.appendingPathComponent("Subviews")
+    let destination = subviews.appendingPathComponent(child)
+    let factory = subviews.appendingPathComponent("\(feature)SubviewsFactory.swift")
+    guard factory.resolvingSymlinksInPath().path == factory.path else { throw Problem("Unsafe factory path") }
+    let files = try ["\(child)View.swift": render("Subview/View", child: child), "\(child)Model.swift": render("Subview/Model", child: child)]
+    let method = try render("Subview/FactoryMethod", child: child)
+    if !fm.fileExists(atPath: subviews.path) {
+        var contents = Dictionary(uniqueKeysWithValues: files.map { (child + "/" + $0.key, $0.value) })
+        contents[factory.lastPathComponent] = try render("Subview/Factory", child: child).replacingOccurrences(of: "__METHOD__", with: method)
+        try create(subviews, contents)
+    } else {
+        let source = try String(contentsOf: factory, encoding: .utf8)
+        guard let declaration = source.range(of: "(?m)^public struct \(feature)SubviewsFactory\\s*\\{", options: .regularExpression),
+              let closing = source.range(of: "(?m)^}", options: .regularExpression, range: declaration.upperBound..<source.endIndex),
+              source.range(of: "\\bfunc make\(child)\\s*\\(", options: .regularExpression) == nil else {
+            throw Problem("Invalid factory or duplicate make\(child)")
+        }
+        let before = String(source[..<closing.lowerBound]).replacingOccurrences(of: "\\s+$", with: "", options: .regularExpression)
+        let updated = before + "\n\n" + method + String(source[closing.lowerBound...])
+        try create(destination, files)
+        do { try updated.write(to: factory, atomically: true, encoding: .utf8) }
+        catch { try? fm.removeItem(at: destination); throw error }
+    }
+    return destination
+}
+
+do { print(try generate().path.dropFirst(root.path.count + 1)) }
+catch { FileHandle.standardError.write(Data("\(error)\n".utf8)); exit(1) }

@@ -1,0 +1,21 @@
+// Created by alrzi.
+// Copyright © 2026 alrzi. All rights reserved.
+
+import SwiftUI
+
+public enum __FEATURE__Factory {
+    public static func viewModel() -> __FEATURE__ViewModel {
+        __FEATURE__ViewModel()
+    }
+
+    public static func view(
+        viewModel: __FEATURE__ViewModel,
+        onScreenDidAppear: @escaping () -> Void,
+    ) -> some View {
+        __FEATURE__View(viewModel: viewModel) { event in
+            switch event {
+            case .appeared: onScreenDidAppear()
+            }
+        }
+    }
+}

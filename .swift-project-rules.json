@@ -1,0 +1,75 @@
+{
+  "appearanceEnvironmentKeys" : [
+    "agentDocumentStyle",
+    "boardPalette",
+    "playerPieceSet"
+  ],
+  "dependencies" : {
+    "diModule" : null,
+    "preferencesBackends" : [
+      "PreferencesStore",
+      "PreferencesBackend",
+      "KeyValueStorageProtocol"
+    ]
+  },
+  "exampleProjectNames" : [
+    "AppFlowAssembly",
+    "AppearanceView",
+    "AppearanceViewModel",
+    "Board",
+    "Practice",
+    "PracticeProgressModel",
+    "PracticeView",
+    "PuzzleBoard",
+    "PuzzlePractice",
+    "Square",
+    "Training",
+    "TrainingHome",
+    "board",
+    "mistakeCount",
+    "playfield"
+  ],
+  "files" : {
+    ".swiftformat" : "0c17d22e8b079827605798d2062bc03bf985e8c58eb139d5e730262b47e0f719",
+    ".swiftlint.yml" : "5a7586ec16df1442c7587948536d8214083d30a943a0e0328419cad144dcdf65",
+    "Rules/Swift.md" : "5c6537bfa77f754c07d808e85ed89a33c4ebae9d3127886a87d49005362b8571",
+    "mise.toml" : "04fd1f66412f988f88295e3c3476c70d5945677706682e033f1653cf00331500"
+  },
+  "modules" : {
+    "app" : "PuzzleBoard",
+    "data" : "PuzzleData",
+    "domain" : "Domain",
+    "ui" : "BoardUI"
+  },
+  "names" : {
+    "domainAssembly" : "DomainAssembly"
+  },
+  "paths" : {
+    "app" : "PuzzleBoard",
+    "assemblies" : "PuzzleBoard/Assemblies",
+    "contracts" : "Packages/Core/Domain/Sources/Domain/Storage",
+    "data" : "Packages/Core/Data",
+    "domain" : "Packages/Core/Domain",
+    "entry" : "PuzzleBoard/PuzzleBoardApp.swift",
+    "packages" : "Packages",
+    "presentation" : "Packages/Presentation",
+    "tests" : "PuzzleBoardTests",
+    "ui" : "Packages/CommonUI"
+  },
+  "storage" : {
+    "sqlite" : {
+      "assembly" : "DataAssembly",
+      "databases" : [
+        "PuzzleCatalogDatabase",
+        "ProgressDatabase"
+      ],
+      "driver" : "DatabaseQueue",
+      "entryType" : "PuzzleBoardApp",
+      "opener" : "open",
+      "openerType" : "SQLiteDatabase",
+      "opening" : "onDemand",
+      "startup" : "start"
+    }
+  },
+  "version" : "2.0.0"
+}

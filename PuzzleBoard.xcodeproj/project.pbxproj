@@ -1,0 +1,949 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08CA21EE0244DC8B91982A77 /* PuzzlePractice in Frameworks */ = {isa = PBXBuildFile; productRef = 7A11D7A161C97D173999CADF /* PuzzlePractice */; };
+		22C85E28DF0842B0B44CCA00 /* Appearance in Frameworks */ = {isa = PBXBuildFile; productRef = B38E06A8734A42A6AAEE47DA /* Appearance */; };
+		3042945740B7D6C7CFB06B81 /* TrainingHome in Frameworks */ = {isa = PBXBuildFile; productRef = 82D3F1E1DAAC403FBDD9F96B /* TrainingHome */; };
+		39DD6A46DA1FD58F12E6ABB1 /* StatisticsAssistant in Frameworks */ = {isa = PBXBuildFile; productRef = CB17A183151764F9853DA041 /* StatisticsAssistant */; };
+		5C900D5838AC4B4A8D9D710B /* BoardUI in Frameworks */ = {isa = PBXBuildFile; productRef = A7A4727B9BD0B0D78CF0BBEE /* BoardUI */; };
+		606CA7D5137723F6CA977D46 /* PuzzleData in Frameworks */ = {isa = PBXBuildFile; productRef = 3EEEEDD8FE893144CFD75857 /* PuzzleData */; };
+		80793B3FC3ED6905FF5742DB /* PuzzleData in Frameworks */ = {isa = PBXBuildFile; productRef = 9D1BAEEF6A07CC360DBFBD68 /* PuzzleData */; };
+		83636B65CA7B5814487E0452 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = C8B2FEBAC9C9331F151185D1 /* Domain */; };
+		A5069221D7028E09B59606E3 /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = CB128CFA42B2F839871A5D1F /* Domain */; };
+		A51C00000000000000000001 /* PuzzleBoardWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A51C00000000000000000002 /* PuzzleBoardWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A51C00000000000000000012 /* TrainingWidgetDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51C00000000000000000011 /* TrainingWidgetDefaults.swift */; };
+		A51C00000000000000000013 /* KeyValueStorage in Frameworks */ = {isa = PBXBuildFile; productRef = A51C00000000000000000014 /* KeyValueStorage */; };
+		A5B6DE90E00B45B594ACE7D8 /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = A0658D7FB2A4431796175733 /* GRDB */; };
+		AAACB3501F2300DD00000001 /* TrainingSetup in Frameworks */ = {isa = PBXBuildFile; productRef = AAACB3501F2300DD00000002 /* TrainingSetup */; };
+		AAACB3501F2300DD00000003 /* TrainingSetup in Frameworks */ = {isa = PBXBuildFile; productRef = AAACB3501F2300DD00000004 /* TrainingSetup */; };
+		AC34D5CAA4990D8F90C4C7CC /* BoardUI in Frameworks */ = {isa = PBXBuildFile; productRef = A7A4727B9BD0B0D78CF0BBEE /* BoardUI */; };
+		BCDF00000000000000000000 /* Logging in Frameworks */ = {isa = PBXBuildFile; productRef = BCDE00000000000000000000 /* Logging */; };
+		BCDF00000000000000000001 /* LoggingAPI in Frameworks */ = {isa = PBXBuildFile; productRef = BCDE00000000000000000001 /* LoggingAPI */; };
+		BCDF00000000000000000002 /* LoggingAPI in Frameworks */ = {isa = PBXBuildFile; productRef = BCDE00000000000000000002 /* LoggingAPI */; };
+		BCDF00000000000000000003 /* Logging in Embed Frameworks */ = {isa = PBXBuildFile; productRef = BCDE00000000000000000000 /* Logging */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CBD9218F95EE48E90F85C23E /* StatisticsAssistant in Frameworks */ = {isa = PBXBuildFile; productRef = 6BE8D2D543807B75E4A7A307 /* StatisticsAssistant */; };
+		CD89D101E702DC194A1A8F81 /* AgentUI in Frameworks */ = {isa = PBXBuildFile; productRef = BD8F6C2AEFE115186A3A750F /* AgentUI */; };
+		D75085D65A20C0ECF12B5334 /* TrainingHome in Frameworks */ = {isa = PBXBuildFile; productRef = A6B2EB4F3D061583CA2DF949 /* TrainingHome */; };
+		DAF0E4FAEFE34684AE3884FB /* Appearance in Frameworks */ = {isa = PBXBuildFile; productRef = DADB8870C5D74A7FA2EACDBB /* Appearance */; };
+		DCAF00000000000000000000 /* DevicePermissions in Frameworks */ = {isa = PBXBuildFile; productRef = DCAE00000000000000000000 /* DevicePermissions */; };
+		DCBF00000000000000000000 /* VoiceDictation in Frameworks */ = {isa = PBXBuildFile; productRef = DCBE00000000000000000000 /* VoiceDictation */; };
+		E58B17169B0615E9CEF04500 /* PuzzlePractice in Frameworks */ = {isa = PBXBuildFile; productRef = F53A7CC1651C167715C89C5E /* PuzzlePractice */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5DE30FE8E4F00365B62FB69E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 603898AD79E1F24CB3C3B2A4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 95FD6831E6214302B910B93E;
+			remoteInfo = PuzzleBoard;
+		};
+		A51C00000000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 603898AD79E1F24CB3C3B2A4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A51C00000000000000000004;
+			remoteInfo = PuzzleBoardWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A51C00000000000000000005 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A51C00000000000000000001 /* PuzzleBoardWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCDF00000000000000000004 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				BCDF00000000000000000003 /* Logging in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		47DEB7C0AD5667A51544822F /* StatisticsAssistant */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = StatisticsAssistant; sourceTree = "<group>"; };
+		4E5B0A1A13DB432B0CF7DBE1 /* PuzzlePractice */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = PuzzlePractice; sourceTree = "<group>"; };
+		59A3BBF0B949E22AA93A8DB8 /* PuzzleBoardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PuzzleBoardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6687EF66C62A2AAFCD46BE8A /* PuzzleBoard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PuzzleBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		87102AC65FB118DA7A4A96E5 /* Domain */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Domain; sourceTree = "<group>"; };
+		8B547EDC72C2125EDF36F9CB /* TrainingHome */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = TrainingHome; sourceTree = "<group>"; };
+		8D60501BCC192783A9F6BE37 /* CommonUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CommonUI; sourceTree = "<group>"; };
+		9AFDF9FEBA5E47FC8C4F5B18 /* Data */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Data; sourceTree = "<group>"; };
+		9B45D4B830DF4490881BBDF1 /* Appearance */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Appearance; sourceTree = "<group>"; };
+		A51C00000000000000000002 /* PuzzleBoardWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PuzzleBoardWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A51C00000000000000000011 /* TrainingWidgetDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TrainingWidgetDefaults.swift; path = Packages/Core/Data/Sources/PuzzleData/Defaults/Widget/TrainingWidgetDefaults.swift; sourceTree = SOURCE_ROOT; };
+		AAACB3501F2300DD00000005 /* TrainingSetup */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = TrainingSetup; sourceTree = "<group>"; };
+		BCDE00000000000000000004 /* Logging */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Logging; sourceTree = "<group>"; };
+		DCAE00000000000000000004 /* DevicePermissions */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = DevicePermissions; sourceTree = "<group>"; };
+		DCBE00000000000000000004 /* VoiceDictation */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = VoiceDictation; sourceTree = "<group>"; };
+		F5179AA8639A480F9FC9BE4A /* AgentUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = AgentUI; path = Packages/CommonUI/AgentUI; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		86C445935BB6F5C873BE578A /* Exceptions for "PuzzleBoard" folder in "PuzzleBoard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AGENTS.md,
+			);
+			target = 95FD6831E6214302B910B93E /* PuzzleBoard */;
+		};
+		A51C00000000000000000006 /* Exceptions for "Extension" folder in "PuzzleBoardWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A51C00000000000000000004 /* PuzzleBoardWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5A5E4B64BAD3717549428BA3 /* PuzzleBoardTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PuzzleBoardTests;
+			sourceTree = "<group>";
+		};
+		A51C00000000000000000007 /* Extension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A51C00000000000000000006 /* Exceptions for "Extension" folder in "PuzzleBoardWidget" target */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		DAE03910137692EE5808D6B7 /* PuzzleBoard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				86C445935BB6F5C873BE578A /* Exceptions for "PuzzleBoard" folder in "PuzzleBoard" target */,
+			);
+			path = PuzzleBoard;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2262180EE32ABB4124367B5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83636B65CA7B5814487E0452 /* Domain in Frameworks */,
+				606CA7D5137723F6CA977D46 /* PuzzleData in Frameworks */,
+				A5B6DE90E00B45B594ACE7D8 /* GRDB in Frameworks */,
+				AC34D5CAA4990D8F90C4C7CC /* BoardUI in Frameworks */,
+				DAF0E4FAEFE34684AE3884FB /* Appearance in Frameworks */,
+				D75085D65A20C0ECF12B5334 /* TrainingHome in Frameworks */,
+				E58B17169B0615E9CEF04500 /* PuzzlePractice in Frameworks */,
+				BCDF00000000000000000002 /* LoggingAPI in Frameworks */,
+				AAACB3501F2300DD00000001 /* TrainingSetup in Frameworks */,
+				39DD6A46DA1FD58F12E6ABB1 /* StatisticsAssistant in Frameworks */,
+				CD89D101E702DC194A1A8F81 /* AgentUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A1FD141E779E040E914B143 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5069221D7028E09B59606E3 /* Domain in Frameworks */,
+				80793B3FC3ED6905FF5742DB /* PuzzleData in Frameworks */,
+				5C900D5838AC4B4A8D9D710B /* BoardUI in Frameworks */,
+				22C85E28DF0842B0B44CCA00 /* Appearance in Frameworks */,
+				3042945740B7D6C7CFB06B81 /* TrainingHome in Frameworks */,
+				08CA21EE0244DC8B91982A77 /* PuzzlePractice in Frameworks */,
+				BCDF00000000000000000001 /* LoggingAPI in Frameworks */,
+				BCDF00000000000000000000 /* Logging in Frameworks */,
+				DCBF00000000000000000000 /* VoiceDictation in Frameworks */,
+				DCAF00000000000000000000 /* DevicePermissions in Frameworks */,
+				AAACB3501F2300DD00000003 /* TrainingSetup in Frameworks */,
+				CBD9218F95EE48E90F85C23E /* StatisticsAssistant in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A51C0000000000000000000A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A51C00000000000000000013 /* KeyValueStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		412D81333D918928832E94C3 = {
+			isa = PBXGroup;
+			children = (
+				9C4EF27E64C20F287C31CBBE /* Packages */,
+				DCBE00000000000000000005 /* Vendor */,
+				A51C00000000000000000010 /* PuzzleBoardWidget */,
+				DAE03910137692EE5808D6B7 /* PuzzleBoard */,
+				5A5E4B64BAD3717549428BA3 /* PuzzleBoardTests */,
+				EAC6C3D7EB1B457DB52365EF /* Package Dependencies */,
+				F286181B1953621697E519D5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C4EF27E64C20F287C31CBBE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				8D60501BCC192783A9F6BE37 /* CommonUI */,
+				A12F02CC5AF94895BFEFBFFE /* Core */,
+				BCDE00000000000000000004 /* Logging */,
+				DCAE00000000000000000004 /* DevicePermissions */,
+				A2125374BC594A0D87D2BB0C /* Presentation */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		A12F02CC5AF94895BFEFBFFE /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				9AFDF9FEBA5E47FC8C4F5B18 /* Data */,
+				87102AC65FB118DA7A4A96E5 /* Domain */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A2125374BC594A0D87D2BB0C /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				4E5B0A1A13DB432B0CF7DBE1 /* PuzzlePractice */,
+				9B45D4B830DF4490881BBDF1 /* Appearance */,
+				8B547EDC72C2125EDF36F9CB /* TrainingHome */,
+				AAACB3501F2300DD00000005 /* TrainingSetup */,
+				47DEB7C0AD5667A51544822F /* StatisticsAssistant */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		A51C00000000000000000010 /* PuzzleBoardWidget */ = {
+			isa = PBXGroup;
+			children = (
+				A51C00000000000000000007 /* Extension */,
+				A51C00000000000000000011 /* TrainingWidgetDefaults.swift */,
+			);
+			path = PuzzleBoardWidget;
+			sourceTree = "<group>";
+		};
+		DCBE00000000000000000005 /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				DCBE00000000000000000004 /* VoiceDictation */,
+			);
+			path = Vendor;
+			sourceTree = "<group>";
+		};
+		EAC6C3D7EB1B457DB52365EF /* Package Dependencies */ = {
+			isa = PBXGroup;
+			children = (
+				F5179AA8639A480F9FC9BE4A /* AgentUI */,
+			);
+			name = "Package Dependencies";
+			sourceTree = "<group>";
+		};
+		F286181B1953621697E519D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6687EF66C62A2AAFCD46BE8A /* PuzzleBoard.app */,
+				A51C00000000000000000002 /* PuzzleBoardWidget.appex */,
+				59A3BBF0B949E22AA93A8DB8 /* PuzzleBoardTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		80952A4C81079E5D310EF353 /* PuzzleBoardTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFA46B628F3EDA1680C73350 /* Build configuration list for PBXNativeTarget "PuzzleBoardTests" */;
+			buildPhases = (
+				EBAEBDB0028E506F33A3BCC7 /* Sources */,
+				F153D02E2521981896A41487 /* Resources */,
+				2262180EE32ABB4124367B5E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BF7C38DCB4CCAC6BF320C2BE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5A5E4B64BAD3717549428BA3 /* PuzzleBoardTests */,
+			);
+			name = PuzzleBoardTests;
+			packageProductDependencies = (
+				C8B2FEBAC9C9331F151185D1 /* Domain */,
+				3EEEEDD8FE893144CFD75857 /* PuzzleData */,
+				A0658D7FB2A4431796175733 /* GRDB */,
+				A7A4727B9BD0B0D78CF0BBEE /* BoardUI */,
+				DADB8870C5D74A7FA2EACDBB /* Appearance */,
+				A6B2EB4F3D061583CA2DF949 /* TrainingHome */,
+				F53A7CC1651C167715C89C5E /* PuzzlePractice */,
+				BCDE00000000000000000002 /* LoggingAPI */,
+				AAACB3501F2300DD00000002 /* TrainingSetup */,
+				CB17A183151764F9853DA041 /* StatisticsAssistant */,
+				BD8F6C2AEFE115186A3A750F /* AgentUI */,
+			);
+			productName = PuzzleBoardTests;
+			productReference = 59A3BBF0B949E22AA93A8DB8 /* PuzzleBoardTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		95FD6831E6214302B910B93E /* PuzzleBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D82E4A1FBA591B6A9EF6DDFC /* Build configuration list for PBXNativeTarget "PuzzleBoard" */;
+			buildPhases = (
+				0E37F7DB612B462CF7FF79D8 /* Sources */,
+				F06232995F11F80D092CAA8A /* Resources */,
+				6A1FD141E779E040E914B143 /* Frameworks */,
+				BCDF00000000000000000004 /* Embed Frameworks */,
+				A51C00000000000000000005 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A51C0000000000000000000D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DAE03910137692EE5808D6B7 /* PuzzleBoard */,
+			);
+			name = PuzzleBoard;
+			packageProductDependencies = (
+				CB128CFA42B2F839871A5D1F /* Domain */,
+				9D1BAEEF6A07CC360DBFBD68 /* PuzzleData */,
+				A7A4727B9BD0B0D78CF0BBEE /* BoardUI */,
+				B38E06A8734A42A6AAEE47DA /* Appearance */,
+				82D3F1E1DAAC403FBDD9F96B /* TrainingHome */,
+				7A11D7A161C97D173999CADF /* PuzzlePractice */,
+				BCDE00000000000000000001 /* LoggingAPI */,
+				BCDE00000000000000000000 /* Logging */,
+				DCBE00000000000000000000 /* VoiceDictation */,
+				DCAE00000000000000000000 /* DevicePermissions */,
+				AAACB3501F2300DD00000004 /* TrainingSetup */,
+				6BE8D2D543807B75E4A7A307 /* StatisticsAssistant */,
+			);
+			productName = PuzzleBoard;
+			productReference = 6687EF66C62A2AAFCD46BE8A /* PuzzleBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A51C00000000000000000004 /* PuzzleBoardWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A51C0000000000000000000C /* Build configuration list for PBXNativeTarget "PuzzleBoardWidget" */;
+			buildPhases = (
+				A51C00000000000000000008 /* Sources */,
+				A51C0000000000000000000A /* Frameworks */,
+				A51C00000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A51C00000000000000000007 /* Extension */,
+			);
+			name = PuzzleBoardWidget;
+			packageProductDependencies = (
+				A51C00000000000000000014 /* KeyValueStorage */,
+			);
+			productName = PuzzleBoardWidget;
+			productReference = A51C00000000000000000002 /* PuzzleBoardWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		603898AD79E1F24CB3C3B2A4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 1E18A8D3A6D5F0B933C7C783 /* Build configuration list for PBXProject "PuzzleBoard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ru,
+			);
+			mainGroup = 412D81333D918928832E94C3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A51C00000000000000000015 /* XCLocalSwiftPackageReference "../../RemotePackages/KeyValueStorage" */,
+				9F4ADBAD2B124732ABD373BD /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				EA841FFA5E6D4CF092F158E0 /* XCLocalSwiftPackageReference "Packages/CommonUI/AgentUI" */,
+				790574D4F6256024DDFD9545 /* XCLocalSwiftPackageReference "Packages/CommonUI" */,
+				E866E8C91559D73A383EE5B5 /* XCLocalSwiftPackageReference "Packages/Core/Domain" */,
+				E6B9FC23501D319D0B3A0502 /* XCLocalSwiftPackageReference "Packages/Core/Data" */,
+				4C3A70D01FC7DF29FD95E25A /* XCLocalSwiftPackageReference "Packages/Presentation/PuzzlePractice" */,
+				BCDE00000000000000000003 /* XCLocalSwiftPackageReference "Packages/Logging" */,
+				DCBE00000000000000000003 /* XCLocalSwiftPackageReference "Vendor/VoiceDictation" */,
+				DCAE00000000000000000003 /* XCLocalSwiftPackageReference "Packages/DevicePermissions" */,
+				2AE7261A0DA743B790AEC3E9 /* XCLocalSwiftPackageReference "Packages/Presentation/Appearance" */,
+				EABA530FF3A627795446B821 /* XCLocalSwiftPackageReference "Packages/Presentation/TrainingHome" */,
+				AAACB3501F2300DD00000006 /* XCLocalSwiftPackageReference "Packages/Presentation/TrainingSetup" */,
+				BB5E68DF9813B0A9F2B74EA3 /* XCLocalSwiftPackageReference "Packages/Presentation/StatisticsAssistant" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F286181B1953621697E519D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				95FD6831E6214302B910B93E /* PuzzleBoard */,
+				80952A4C81079E5D310EF353 /* PuzzleBoardTests */,
+				A51C00000000000000000004 /* PuzzleBoardWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A51C00000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F06232995F11F80D092CAA8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F153D02E2521981896A41487 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E37F7DB612B462CF7FF79D8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A51C00000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A51C00000000000000000012 /* TrainingWidgetDefaults.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBAEBDB0028E506F33A3BCC7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A51C0000000000000000000D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A51C00000000000000000004 /* PuzzleBoardWidget */;
+			targetProxy = A51C00000000000000000003 /* PBXContainerItemProxy */;
+		};
+		BF7C38DCB4CCAC6BF320C2BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 95FD6831E6214302B910B93E /* PuzzleBoard */;
+			targetProxy = 5DE30FE8E4F00365B62FB69E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1E8DCAAFE0FD35EEC363F8AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PuzzleBoard/PuzzleBoard.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQ88P485N9;
+				INFOPLIST_KEY_CFBundleDisplayName = "Board Puzzles";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.board-games";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record your question about training statistics.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Transcribe your question about training statistics.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alrzi.PuzzleBoard;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		625A7623E4B1942AA621D60E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = LQ88P485N9;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = alrzi.PuzzleBoard.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PuzzleBoard.app/PuzzleBoard";
+			};
+			name = Release;
+		};
+		67909E70CF8203076AEB2B7E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = LQ88P485N9;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = alrzi.PuzzleBoard.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PuzzleBoard.app/PuzzleBoard";
+			};
+			name = Debug;
+		};
+		7FE6FBB7A258E02F54BB22DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COMPILATION_CACHE_ENABLE_CACHING = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				EXCLUDED_ARCHS = x86_64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A51C0000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PuzzleBoardWidget/Extension/PuzzleBoardWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQ88P485N9;
+				INFOPLIST_FILE = PuzzleBoardWidget/Extension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Board Puzzles";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alrzi.PuzzleBoard.Widget;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A51C0000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PuzzleBoardWidget/Extension/PuzzleBoardWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQ88P485N9;
+				INFOPLIST_FILE = PuzzleBoardWidget/Extension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Board Puzzles";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alrzi.PuzzleBoard.Widget;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BDD93FB3CD39167ADC85B13C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PuzzleBoard/PuzzleBoard.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQ88P485N9;
+				INFOPLIST_KEY_CFBundleDisplayName = "Board Puzzles";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.board-games";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record your question about training statistics.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Transcribe your question about training statistics.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = alrzi.PuzzleBoard;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFEDE0A5667EDDD06BA6F45B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COMPILATION_CACHE_ENABLE_CACHING = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				EXCLUDED_ARCHS = x86_64;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1E18A8D3A6D5F0B933C7C783 /* Build configuration list for PBXProject "PuzzleBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7FE6FBB7A258E02F54BB22DD /* Debug */,
+				CFEDE0A5667EDDD06BA6F45B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A51C0000000000000000000C /* Build configuration list for PBXNativeTarget "PuzzleBoardWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A51C0000000000000000000E /* Debug */,
+				A51C0000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFA46B628F3EDA1680C73350 /* Build configuration list for PBXNativeTarget "PuzzleBoardTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67909E70CF8203076AEB2B7E /* Debug */,
+				625A7623E4B1942AA621D60E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D82E4A1FBA591B6A9EF6DDFC /* Build configuration list for PBXNativeTarget "PuzzleBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDD93FB3CD39167ADC85B13C /* Debug */,
+				1E8DCAAFE0FD35EEC363F8AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2AE7261A0DA743B790AEC3E9 /* XCLocalSwiftPackageReference "Packages/Presentation/Appearance" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Presentation/Appearance;
+		};
+		4C3A70D01FC7DF29FD95E25A /* XCLocalSwiftPackageReference "Packages/Presentation/PuzzlePractice" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Presentation/PuzzlePractice;
+		};
+		790574D4F6256024DDFD9545 /* XCLocalSwiftPackageReference "Packages/CommonUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CommonUI;
+		};
+		A51C00000000000000000015 /* XCLocalSwiftPackageReference "../../RemotePackages/KeyValueStorage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../RemotePackages/KeyValueStorage;
+		};
+		AAACB3501F2300DD00000006 /* XCLocalSwiftPackageReference "Packages/Presentation/TrainingSetup" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Presentation/TrainingSetup;
+		};
+		BB5E68DF9813B0A9F2B74EA3 /* XCLocalSwiftPackageReference "Packages/Presentation/StatisticsAssistant" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Presentation/StatisticsAssistant;
+		};
+		BCDE00000000000000000003 /* XCLocalSwiftPackageReference "Packages/Logging" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Logging;
+		};
+		DCAE00000000000000000003 /* XCLocalSwiftPackageReference "Packages/DevicePermissions" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DevicePermissions;
+		};
+		DCBE00000000000000000003 /* XCLocalSwiftPackageReference "Vendor/VoiceDictation" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/VoiceDictation;
+		};
+		E6B9FC23501D319D0B3A0502 /* XCLocalSwiftPackageReference "Packages/Core/Data" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/Data;
+		};
+		E866E8C91559D73A383EE5B5 /* XCLocalSwiftPackageReference "Packages/Core/Domain" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Core/Domain;
+		};
+		EA841FFA5E6D4CF092F158E0 /* XCLocalSwiftPackageReference "Packages/CommonUI/AgentUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CommonUI/AgentUI;
+		};
+		EABA530FF3A627795446B821 /* XCLocalSwiftPackageReference "Packages/Presentation/TrainingHome" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Presentation/TrainingHome;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9F4ADBAD2B124732ABD373BD /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 7.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3EEEEDD8FE893144CFD75857 /* PuzzleData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PuzzleData;
+		};
+		6BE8D2D543807B75E4A7A307 /* StatisticsAssistant */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StatisticsAssistant;
+		};
+		7A11D7A161C97D173999CADF /* PuzzlePractice */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PuzzlePractice;
+		};
+		82D3F1E1DAAC403FBDD9F96B /* TrainingHome */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TrainingHome;
+		};
+		9D1BAEEF6A07CC360DBFBD68 /* PuzzleData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PuzzleData;
+		};
+		A0658D7FB2A4431796175733 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9F4ADBAD2B124732ABD373BD /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+		A51C00000000000000000014 /* KeyValueStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeyValueStorage;
+		};
+		A6B2EB4F3D061583CA2DF949 /* TrainingHome */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TrainingHome;
+		};
+		A7A4727B9BD0B0D78CF0BBEE /* BoardUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BoardUI;
+		};
+		AAACB3501F2300DD00000002 /* TrainingSetup */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TrainingSetup;
+		};
+		AAACB3501F2300DD00000004 /* TrainingSetup */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TrainingSetup;
+		};
+		B38E06A8734A42A6AAEE47DA /* Appearance */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Appearance;
+		};
+		BCDE00000000000000000000 /* Logging */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Logging;
+		};
+		BCDE00000000000000000001 /* LoggingAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LoggingAPI;
+		};
+		BCDE00000000000000000002 /* LoggingAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LoggingAPI;
+		};
+		BD8F6C2AEFE115186A3A750F /* AgentUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AgentUI;
+		};
+		C8B2FEBAC9C9331F151185D1 /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		CB128CFA42B2F839871A5D1F /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+		CB17A183151764F9853DA041 /* StatisticsAssistant */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StatisticsAssistant;
+		};
+		DADB8870C5D74A7FA2EACDBB /* Appearance */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Appearance;
+		};
+		DCAE00000000000000000000 /* DevicePermissions */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DevicePermissions;
+		};
+		DCBE00000000000000000000 /* VoiceDictation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = VoiceDictation;
+		};
+		F53A7CC1651C167715C89C5E /* PuzzlePractice */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PuzzlePractice;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 603898AD79E1F24CB3C3B2A4 /* Project object */;
+}

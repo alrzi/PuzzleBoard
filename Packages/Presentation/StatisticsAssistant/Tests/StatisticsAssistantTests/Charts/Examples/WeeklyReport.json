@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "root": {
+    "type": "card",
+    "slots": {
+      "header": [
+        {
+          "type": "text",
+          "props": {
+            "value": "Какие задачи я пропускал?"
+          }
+        }
+      ],
+      "content": [
+        {
+          "type": "tabs",
+          "slots": {
+            "content": [
+              {
+                "type": "tab",
+                "props": {
+                  "title": "По темам"
+                },
+                "slots": {
+                  "content": [
+                    {
+                      "type": "metric",
+                      "props": {
+                        "title": "Пропущено за неделю",
+                        "value": 17
+                      },
+                      "modifiers": [
+                        {
+                          "props": {
+                            "value": 12
+                          },
+                          "type": "padding"
+                        },
+                        {
+                          "props": {
+                            "color": "teal"
+                          },
+                          "type": "background"
+                        },
+                        {
+                          "props": {
+                            "value": 14
+                          },
+                          "type": "cornerRadius"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "columnChart",
+                      "props": {
+                        "title": "Пропуски по темам",
+                        "values": [
+                          {
+                            "label": "Мат",
+                            "value": 8
+                          },
+                          {
+                            "label": "Вилка",
+                            "value": 6
+                          },
+                          {
+                            "label": "Связка",
+                            "value": 3
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "tab",
+                "props": {
+                  "title": "По дням"
+                },
+                "slots": {
+                  "content": [
+                    {
+                      "type": "lineChart",
+                      "props": {
+                        "title": "Пропуски по дням",
+                        "values": [
+                          {
+                            "label": "Пн",
+                            "value": 2
+                          },
+                          {
+                            "label": "Вт",
+                            "value": 3
+                          },
+                          {
+                            "label": "Ср",
+                            "value": 0
+                          },
+                          {
+                            "label": "Чт",
+                            "value": 1
+                          },
+                          {
+                            "label": "Пт",
+                            "value": 5
+                          },
+                          {
+                            "label": "Сб",
+                            "value": 4
+                          },
+                          {
+                            "label": "Вс",
+                            "value": 2
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "footer": [
+        {
+          "type": "text",
+          "props": {
+            "value": "Шахматы · 7 дней · Пример данных"
+          }
+        }
+      ]
+    }
+  }
+}

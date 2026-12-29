@@ -1,0 +1,14 @@
+--indent 4
+--indentcase false
+--ranges no-space
+--elseposition next-line
+--wraparguments before-first
+--guardelse next-line
+--enable wrapConditionalBodies
+--stripunusedargs closure-only
+--maxwidth 120
+--trimwhitespace always
+--voidtype void
+--disable redundantSelf
+--suite-name-format preserve
+--exclude Rules/*/*/Valid.swift,Rules/*/*/Invalid.swift

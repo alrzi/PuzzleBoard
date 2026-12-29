@@ -1,0 +1,16 @@
+// Created by alrzi.
+// Copyright © 2026 alrzi. All rights reserved.
+
+import SwiftUI
+
+struct __CHILD__View: View {
+    private let model: __CHILD__Model
+
+    init(model: __CHILD__Model) {
+        self.model = model
+    }
+
+    var body: some View {
+        EmptyView()
+    }
+}

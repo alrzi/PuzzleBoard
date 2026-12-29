@@ -1,0 +1,7 @@
+// Created by alrzi.
+// Copyright © 2026 alrzi. All rights reserved.
+
+import Observation
+
+@Observable
+final class __CHILD__Model {}

@@ -1,0 +1,20 @@
+// Created by alrzi.
+// Copyright © 2026 alrzi. All rights reserved.
+
+@testable import __MODULE__
+import Testing
+
+@Suite("__TITLE__")
+struct __SUITE__ {
+    @Test__ARGUMENTS__
+    func `__SCENARIO__`(__PARAMETERS__) throws {
+        // Given
+        <#Arrange inputs#>
+
+        // When
+        <#Perform the action#>
+
+        // Then
+        #expect(<#Expected result#>)
+    }
+}

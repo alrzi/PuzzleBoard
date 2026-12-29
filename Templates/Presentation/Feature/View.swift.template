@@ -1,0 +1,12 @@
+// Created by alrzi.
+// Copyright © 2026 alrzi. All rights reserved.
+
+import SwiftUI
+
+struct __FEATURE__View: View {
+    let viewModel: __FEATURE__ViewModel
+
+    var body: some View {
+        EmptyView()
+    }
+}

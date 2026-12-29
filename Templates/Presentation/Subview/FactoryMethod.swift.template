@@ -1,0 +1,3 @@
+    func make__CHILD__() -> __CHILD__Model {
+        __CHILD__Model()
+    }
